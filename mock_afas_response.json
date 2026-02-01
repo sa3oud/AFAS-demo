@@ -1,0 +1,20 @@
+{
+  "skip": 0,
+  "take": 100,
+  "rows": [
+    {
+      "EmpId": "1001",
+      "FirstName": "Saad",
+      "LastName": "Sahmad",
+      "Department": "IT Architecture",
+      "StartDate": "2026-02-01"
+    },
+    {
+      "EmpId": "1002",
+      "FirstName": "Kevin",
+      "LastName": "Krishan",
+      "Department": "Human Resources",
+      "StartDate": "2026-02-15"
+    }
+  ]
+}
